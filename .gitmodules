@@ -1,0 +1,3 @@
+[submodule "gym-crm"]
+	path = gym-crm
+	url = git@github.com:N3gD0r/gym-crm.git
