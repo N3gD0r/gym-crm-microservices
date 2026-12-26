@@ -1,3 +1,6 @@
 [submodule "gym-crm"]
 	path = gym-crm
 	url = git@github.com:N3gD0r/gym-crm.git
+[submodule "discovery-service"]
+	path = discovery-service
+	url = git@github.com:N3gD0r/gym-crm-discovery-service.git

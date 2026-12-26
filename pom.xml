@@ -15,6 +15,7 @@
 
   <modules>
     <module>gym-crm</module>
+    <module>discovery-service</module>
   </modules>
 
   <properties>
