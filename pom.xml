@@ -16,6 +16,8 @@
   <modules>
     <module>gym-crm</module>
     <module>discovery-service</module>
+    <module>crm-security</module>
+    <module>training-service</module>
   </modules>
 
   <properties>
