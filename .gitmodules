@@ -7,3 +7,6 @@
 [submodule "training-service"]
 	path = training-service
 	url = git@github.com:N3gD0r/gym-crm-training-service.git
+[submodule "crm-security"]
+	path = crm-security
+	url = git@github.com:N3gD0r/gym-crm-security-service.git
