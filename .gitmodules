@@ -10,3 +10,9 @@
 [submodule "crm-security"]
 	path = crm-security
 	url = git@github.com:N3gD0r/gym-crm-security-service.git
+[submodule "crm-config-server"]
+	path = crm-config-server
+	url = git@github.com:N3gD0r/gym-crm-config-server.git
+[submodule "crm-contracts"]
+	path = crm-contracts
+	url = git@github.com:N3gD0r/gym-crm-contracts.git
